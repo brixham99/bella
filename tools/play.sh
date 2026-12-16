@@ -12,15 +12,15 @@
 #   non-zero real failure (not built, already running, sudo/openvt failure,
 #            display failure, crash)
 #
-# Usage: tools/play.sh [game]        e.g. tools/play.sh swell
+# Usage: tools/play.sh [game]        e.g. tools/play.sh bella
 # Env:   MGS_VT=7          VT the game runs on
 #        MGS_RETURN_VT=1   VT to return to afterwards
 #
 # sudo (always -n, never prompts): exactly
-#   sudo -n /usr/bin/openvt -f -c 7 -s -w -- /home/zen/swell/tools/run-on-vt.sh swell
+#   sudo -n /usr/bin/openvt -f -c 7 -s -w -- /home/zen/bella/tools/run-on-vt.sh bella
 #   sudo -n /usr/bin/chvt 1
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
-GAME=${1:-swell}; [ $# -gt 0 ] && shift
+GAME=${1:-bella}; [ $# -gt 0 ] && shift
 [ $# -gt 0 ] && { echo "play.sh: usage: tools/play.sh [game]" >&2; exit 2; }
 VT=${MGS_VT:-7}
 BACK=${MGS_RETURN_VT:-1}

@@ -1,4 +1,4 @@
-# Swell
+# Bella
 
 ![A bottlenose dolphin glides over a sunlit sandy reef, its pale flank catching the light, with the pod list Pip, Finn, Wren and Mara along the top](screenshots/final_s1.png)
 
@@ -15,7 +15,7 @@ bare-metal-style 3D games for the Raspberry Pi 5. Written in C with no SDL and n
 OpenGL ES 3.1 on the Pi's V3D, through GBM onto DRM/KMS, rendered at 960x540 and upscaled to the display by the
 hardware, with input read raw from evdev and all sound synthesised at run time.
 
-Like Hedgerow, Swell ships baked texture and font assets (about 14 MB) and uses the richer GPU renderer
+Like Hedgerow, Bella ships baked texture and font assets (about 14 MB) and uses the richer GPU renderer
 (painted texture layers with normal and detail maps, god rays, caustics, a reflective sea surface and bloom).
 Every mesh, including the articulated dolphins and the fish, and the whole cove are built in code at start-up or each frame.
 
@@ -43,7 +43,7 @@ together again. With no controller connected it plays itself (demo autopilot).
 
 ## Build (on the Pi 5, Raspberry Pi OS Lite)
     sudo apt install build-essential python3 libgbm-dev libegl-dev libgles-dev libdrm-dev zlib1g-dev
-    make            # -> bin/swell (finds ../assets/ next to the binary, whatever the working directory)
+    make            # -> bin/bella (finds ../assets/ next to the binary, whatever the working directory)
     make size       # binary, asset and source footprint
 
 The baked `assets/swell.pak` (painted texture layers, zlib) and `assets/font.bin`
@@ -51,8 +51,8 @@ The baked `assets/swell.pak` (painted texture layers, zlib) and `assets/font.bin
 `tools/genfont.py` (needs the Crimson Text TTFs, SIL Open Font License; expected in `/usr/share/fonts/truetype/sand-box/google/Crimson Text/`).
 
 ## Run
-    tools/play.sh swell     # takes the screen on tty7, returns to tty1 on quit
-    bin/swell --headless --seconds 3 --shot shots/swell.ppm --shot-frame 120   # off-screen test, needs no display
+    tools/play.sh bella     # takes the screen on tty7, returns to tty1 on quit
+    bin/bella --headless --seconds 3 --shot shots/bella.ppm --shot-frame 120   # off-screen test, needs no display
 
 A game must own the screen (be DRM master), so it can't draw from an SSH pty while another program holds the display.
 `play.sh` switches to tty7 for it; Zen Station on tty1 keeps running and comes back when the game quits.

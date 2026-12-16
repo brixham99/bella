@@ -123,7 +123,7 @@ static void game_init(void) {
         float g = ground_h(h.x, h.z);
         add_school(SP_JELLY, 1, h, 6, fmaxf(g + 3, -26), -2.5f, 0.12f, 0, frr(0.18f, 0.32f));
     }
-    say("Swell", "Your pod is scattered across the cove. Listen for their whistles.", 7);
+    say("Bella", "Your pod is scattered across the cove. Listen for their whistles.", 7);
 }
 
 /* ---------------------------------------------------------------- particles */

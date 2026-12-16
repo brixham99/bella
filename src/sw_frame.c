@@ -25,7 +25,7 @@ static void build_hud(void) {
     vec4 white = { 1, 1, 1, 0.92f }, soft = { 0.85f, 0.95f, 1.0f, 0.75f };
     if (G.title > 0) {
         float a = clampf(G.title / 1.5f, 0, 1) * clampf((8 - G.title) / 1.0f, 0, 1);
-        text(W * 0.5f, H * 0.36f, 96 * u, "Swell", (vec4){ 1, 1, 1, a }, 1, 0);
+        text(W * 0.5f, H * 0.36f, 96 * u, "Bella", (vec4){ 1, 1, 1, a }, 1, 0);
         text(W * 0.5f, H * 0.36f + 36 * u, 20 * u, "a bottlenose dolphin, a scattered pod, and a cove to search", (vec4){ 0.9f, 0.97f, 1, a * 0.9f }, 1, 1);
     }
     /* air: a row of bubbles, bottom left */

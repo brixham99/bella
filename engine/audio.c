@@ -245,7 +245,7 @@ static int open_out(void) {
             pa_ss ss = { 3 /* S16LE */, MGS_SR, 2 };
             pa_ba ba = { (uint32_t)-1, 1920 * 4, (uint32_t)-1, BLK * 4, (uint32_t)-1 };   /* ~40 ms target */
             int err = 0;
-            g_pa = pa_new(0, "Swell", 1, 0, "game", &ss, 0, &ba, &err);
+            g_pa = pa_new(0, "Bella", 1, 0, "game", &ss, 0, &ba, &err);
             if (g_pa) { snprintf(g_dev, sizeof g_dev, "pulse/PipeWire default sink"); return 1; }
         }
     }
